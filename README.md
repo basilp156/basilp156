@@ -23,4 +23,4 @@ I'm looking for an entry-level developer or QA role. I build web and Java/C# app
 ## 🤳 Connect with me
 
 - LinkedIn: [basil-p156](https://www.linkedin.com/in/basil-p156)
-- Email: [basil.world32@gmail.com](mailto:basil.world32@gmail.com)
+- Email: [basil.p156@gmail.com](mailto:basil.p156@gmail.com)
